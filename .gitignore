@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+backups/
+rollback_tool.log
+report.xml
+.pytest_cache/
