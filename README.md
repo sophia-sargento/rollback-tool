@@ -80,5 +80,3 @@ The `Jenkinsfile` installs the requirements and runs the tests on every commit.
 | John Lorenz Molina | NETCONF and YANG configuration, and sandbox testing |
 | Alyzah Zamuelle San Pablo | Core Python logic, rollback checks, and error handling |
 | Sophia Alexandra Sargento | Credential security, GitHub repository, and testing |
-
-Repository: (add your public GitHub link here)
